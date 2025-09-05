@@ -1,0 +1,7 @@
+# Archivos y carpetas de compilación de Arduino/VSCode
+/build/
+/.vscode/
+
+# Archivos específicos del sistema operativo
+.DS_Store
+Thumbs.db
